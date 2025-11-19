@@ -1,6 +1,6 @@
 # How to make a custom keyboard layout for CustomKey
 
-## Introduction
+### Introduction
 A custom keyboard layout for customkey is simply a json file that contains the keyboard configuration.
 For example this is the JSON file of the "QWERTY to JAP Keyboard" layout :
 ```json
@@ -151,16 +151,17 @@ For example this is the JSON file of the "QWERTY to JAP Keyboard" layout :
 }
 ```
 
-## Configuration
+### Configuration
 
-### In the line :
-``"Name": "QWERTY to JAP Keyboard"`` : "QWERTY to JAP Keyboard" is the value of the key "Name" that appears in the layout drop-down list (ComboBox).
+**In the line :**
+- ``"Name": "QWERTY to JAP Keyboard"`` : "QWERTY to JAP Keyboard" is the value of the key "Name" that appears in the layout drop-down list (ComboBox).
 
-``"Key1_Char": "ろ"`` : "ろ" is the value of Key1_Char which corresponds on which character/value to be assigned to key number 1.
+- ``"Key1_Char": "ろ"`` : "ろ" is the value of Key1_Char which corresponds on which character/value to be assigned to key number 1.
 The KeyID of CustomKey can be displayed with the KeyID layout which is include by default in the application.
 
-``"Key1_ID": "VcBackQuote"`` : "VcBackQuote" is the KeyID of your keyboard.
+- ``"Key1_ID": "VcBackQuote"`` : "VcBackQuote" is the KeyID of your keyboard.
 You can get the ID of a key in the layout window accessible by going to ``Settings --> (Temporary) Open Key ID getter``, then focus the opened window and press a key. The ID of the key supported by CustomKey should be displayed. You can easily copy this ID using the "Copy Key ID" button.
 
-### Short Example :
-I when to replace my key labeled ... (TO DO)
+**Short Example :**
+
+(TO DO)
